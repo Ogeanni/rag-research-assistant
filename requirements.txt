@@ -1,0 +1,4 @@
+pymupdf 
+langchain-text-splitters
+openai 
+chromadb
